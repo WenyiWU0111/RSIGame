@@ -2,10 +2,11 @@
 
 <img src="assets/rsigame-icon.png" alt="RSIGame" width="180">
 
-# RSIGame: Autonomous Agentic Game Development with Recursive Self-improvement
+# RSIGame: Controllable Agentic Game Development with Recursive Self-improvement
 
 **Play. Verify. Evolve.**
 
+[![ICLR 2027](https://img.shields.io/badge/ICLR-2027-4b44ce.svg)](https://openreview.net/forum?id=EF6itimiZY)
 [![arXiv](assets/arxiv-badge.svg)](https://arxiv.org/abs/2609.39045)
 [![HF Daily Papers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fpapers%2F2609.39045&query=%24.upvotes&label=HF%20Daily%20Papers&suffix=%20upvotes&color=FFD21E&logo=huggingface&cacheSeconds=1800)](https://huggingface.co/papers/2609.39045)
 [![Project Page](https://img.shields.io/badge/Project-Page-blue.svg)](https://huggingface.co/spaces/RSIGame/rsigame-page)
@@ -25,6 +26,7 @@ evolution through high-level guidance.**
 
 ## 📰 News
 
+- **2026.12** 🎉 RSIGame is accepted to **ICLR 2027**! [[OpenReview]](https://openreview.net/forum?id=EF6itimiZY)
 - **2026.10** 🔥 RSIGame is on [Hugging Face Daily Papers](https://huggingface.co/papers/2609.39045) (#10 on October 1, 2026) — <a href="https://huggingface.co/papers/2609.39045"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fpapers%2F2609.39045&query=%24.upvotes&label=HF%20Daily%20Papers&suffix=%20upvotes&color=FFD21E&logo=huggingface&cacheSeconds=1800" alt="HF Daily Papers upvotes" align="top"></a> and counting. Thank you for the support!
 
 <!-- Daily Papers rank is a snapshot taken October 5, 2026 (UTC): https://huggingface.co/papers/date/2026-10-01 -->
@@ -289,15 +291,13 @@ redistributed here.
 ## Citation
 
 ```bibtex
-@misc{wu2026rsigame,
-  title  = {RSIGame: Autonomous Agentic Game Development with Recursive Self-improvement},
-  author = {Wu, Wenyi and Fu, Minghao and You, Jieyu and Zhou, Kun and Liu, Siqi and
-            Salvi, Aayush and Lin, Yiheng and Zhang, Ce and Lan, Xiaohan and Zhu, Jiahui and
-            Zhong, Yujie and She, Qi and Huang, Biwei},
-  year   = {2026},
-  eprint = {2609.39045},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.CL},
-  url    = {https://arxiv.org/abs/2609.39045}
+@inproceedings{wu2027rsigame,
+  title     = {RSIGame: Controllable Agentic Game Development with Recursive Self-improvement},
+  author    = {Wu, Wenyi and Fu, Minghao and You, Jieyu and Zhou, Kun and Liu, Siqi and
+               Salvi, Aayush and Lin, Yiheng and Zhang, Ce and Lan, Xiaohan and Zhu, Jiahui and
+               Zhong, Yujie and She, Qi and Huang, Biwei},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=EF6itimiZY}
 }
 ```
